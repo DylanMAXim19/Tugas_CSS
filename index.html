@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Belajar CSS</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        /* CSS untuk class header */
+        .header {
+            background-color: red;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* Setting layout maksimal screen size */
+        @media screen and (max-width:600px) {
+            .columnA, .columnB, .columnC {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- header web -->
+     <div class="header">
+        <h2 style="color: white;font-size: 200%;">
+            Jet 2 Holidays
+        </h2>
+     </div>
+
+     <!-- menu web -->
+      <div class="nav_menu">
+        <a href="#" class="active">Beranda</a>
+        <a href="#">Jet2holidays</a>
+        <a href="#">Flight</a>
+      </div>
+
+      <!-- content -->
+       <div class="row">
+        <div class="columnA">
+            <h2>columnA</h2>
+            <p>Nothing beats a Jet2holiday!
+And right now, you can save fifty pounds per person
+That's two hundred pounds off for a family of four
+We've got millions of free child place holidays available
+With twenty two kilograms of baggage included
+Book now with Jet2holidays
+Package holidays you can trust
+ABTA No. protected</p>
+        </div>
+
+        <div class="columnB">
+            <h2>columnB</h2>
+            <p>Nothing beats a Jet2holiday! And right now, you can save fifty pounds per person
+That's two hundred pounds off for a family of four
+We've got millions of free child place holidays available
+With twenty two kilograms of baggage included
+Book now with Jet2holidays
+Package holidays you can trust
+ABTA No. protected</p>
+        </div>
+        <div class="columnC">
+            <h2>Column C</h2>
+            <p>Nothing beats a Jet2holiday! And right now, you can save fifty pounds per person
+That's two hundred pounds off for a family of four
+We've got millions of free child place holidays available
+With twenty two kilograms of baggage included
+Book now with Jet2holidays
+Package holidays you can trust
+ABTA No. protected</p>
+        </div>
+       </div>
+</body>
+</html>
