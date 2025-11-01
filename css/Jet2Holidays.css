@@ -1,0 +1,33 @@
+/* CSS untuk menu */
+.nav_menu {
+    overflow: hidden;
+    background-color: orange;
+}
+.nav_menu a {
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+.nav_menu a:hover {
+    background-color: white;
+    color: red;
+}
+.active {
+    background-color: rgb(202, 131, 0);
+    color: red;
+}
+
+/* CSS untuk konten */
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: justify;
+}
+
+h2 {
+  color: red;
+  text-align: center;
+}
